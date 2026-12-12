@@ -7,7 +7,7 @@ import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 import "./Navbar.css";
 
-const links = [["Studio", "/about"], ["Services", "/services"], ["Templates", "/portfolio"]];
+const links = [["Studio", "/about"], ["Services", "/services"], ["Templates", "/portfolio"], ["Digital card", "/card"]];
 export default function Navbar() {
   const pathname = usePathname();
   const reduceMotion = useReducedMotion();

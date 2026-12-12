@@ -198,3 +198,5 @@
 .hero-emphasis { background-image:linear-gradient(110deg,#70d7ff 0%,#53e1ad 62%,#c1f376 110%); }
 .gradient-text { background-image:var(--gradient); }
 :root[data-theme="light"] .hero-glow { opacity:.72; }
+
+.home-card-link{display:inline-flex;align-items:center;gap:8px;margin-top:15px;color:#88e5bb;font-size:11px;transition:gap .2s,color .2s}.home-card-link:hover{gap:12px;color:#c3ffdc}:root[data-theme="light"] .home-card-link{color:#157e60}
