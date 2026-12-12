@@ -7,14 +7,14 @@ import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 import "./Navbar.css";
 
-const links = [["Studio", "/about"], ["Services", "/services"], ["Work", "/portfolio"]];
+const links = [["Studio", "/about"], ["Services", "/services"], ["Templates", "/portfolio"]];
 export default function Navbar() {
   const pathname = usePathname();
   const reduceMotion = useReducedMotion();
   const [open, setOpen] = useState(false);
   return <header className="nav-shell">
     <nav className="nav-bar mx-auto flex items-center justify-between" aria-label="Main navigation">
-      <Link className="brand flex items-center" href="/" aria-label="Northstar home" onClick={() => setOpen(false)}><span className="brand-mark">N<span><Sparkles size={10} strokeWidth={2.2} /></span></span><span className="brand-lockup"><span className="brand-name">northstar<span>{"\u00AE"}</span></span><small>INDEPENDENT CREATIVE STUDIO</small></span></Link>
+      <Link className="brand flex items-center" href="/" aria-label="NEXORA home" onClick={() => setOpen(false)}><span className="brand-mark">N<span><Sparkles size={10} strokeWidth={2.2} /></span></span><span className="brand-lockup"><span className="brand-name">NEXORA<span>{"\u00AE"}</span></span><small>DIGITAL STUDIO / FUTURE READY</small></span></Link>
       <div className="nav-links items-center">
         {links.map(([label, href]) => <Link key={href} className={`nav-link ${pathname === href ? "is-active" : ""}`} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</Link>)}
       </div>

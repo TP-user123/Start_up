@@ -18,8 +18,8 @@ export default function ContactForm({ initialService = "" }) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setError("That email address doesn’t look quite right. Please check it and try again."); return; }
     const subject = encodeURIComponent(`Project enquiry from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${data.get("phone") || "Not provided"}\nService: ${data.get("service") || "Not selected"}\nBudget: ${data.get("budget") || "Not selected"}\n\n${message}`);
-    setStatus("Your email app is ready with your project note. If it didn’t open, email us directly at hello@northstar.studio.");
-    window.location.href = `mailto:hello@northstar.studio?subject=${subject}&body=${body}`;
+    setStatus("Your email app is ready with your project note. If it didn’t open, email us directly at hello@nexora.studio.");
+    window.location.href = `mailto:hello@nexora.studio?subject=${subject}&body=${body}`;
   }
   return <form className="contact-form" onSubmit={submit} noValidate>
     <div className="form-heading"><span>THE SHORT VERSION</span><p>We&apos;ll take it from here.</p></div>

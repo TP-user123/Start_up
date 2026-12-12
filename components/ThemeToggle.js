@@ -4,7 +4,7 @@ import { Moon, Sun } from "lucide-react";
 import "./ThemeToggle.css";
 
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState("dark");
+  const [theme, setTheme] = useState("light");
 
   useEffect(() => {
     const activeTheme = document.documentElement.dataset.theme === "light" ? "light" : "dark";
@@ -14,7 +14,7 @@ export default function ThemeToggle() {
   function toggleTheme() {
     const nextTheme = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = nextTheme;
-    try { localStorage.setItem("northstar-theme", nextTheme); } catch {}
+    try { localStorage.setItem("nexora-theme", nextTheme); } catch {}
     setTheme(nextTheme);
   }
 

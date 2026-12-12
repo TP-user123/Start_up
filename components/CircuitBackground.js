@@ -59,7 +59,7 @@ export default function CircuitBackground() {
         horizontal = !horizontal;
       }
       if (pulses.length >= MAX_PULSES) pulses.shift();
-      pulses.push({ route, started: performance.now(), hue: [200, 148, 2][Math.floor(Math.random() * 3)] });
+      pulses.push({ route, started: performance.now(), hue: [176, 151, 194][Math.floor(Math.random() * 3)] });
       if (!frame) frame = requestAnimationFrame(draw);
     };
 
@@ -90,7 +90,7 @@ export default function CircuitBackground() {
         const progress = normalizedProgress * (pulse.route.length - 1);
         const segment = Math.min(Math.floor(progress), pulse.route.length - 2);
         const amount = Math.min(1, Math.max(0, progress - segment));
-        const color = pulse.hue === 2 ? "244,91,88" : pulse.hue === 148 ? "42,190,139" : "65,153,255";
+        const color = pulse.hue === 194 ? "190,235,102" : pulse.hue === 151 ? "42,210,151" : "63,205,230";
         context.save();
         context.lineCap = "round";
         context.lineJoin = "round";
